@@ -32,9 +32,10 @@ document.addEventListener('keydown', (e) => {
 
 // Load products from API
 let products = [];
+const API_URL = 'https://lysdewy-shop.onrender.com';
 
 function loadProductsFromStorage() {
-     fetch('http://127.0.0.1:3000/api/products')
+     fetch(API_URL + '/api/products')
          .then(r => r.json())
          .then(data => {
              products = data;

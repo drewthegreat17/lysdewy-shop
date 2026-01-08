@@ -18,8 +18,10 @@ function adminLogout() {
     document.getElementById('admin-dashboard').style.display = 'none';
 }
 
+const API_URL = 'https://lysdewy-shop.onrender.com';
+
 function loadProducts() {
-     fetch('http://127.0.0.1:3000/api/products')
+     fetch(API_URL + '/api/products')
          .then(r => r.text())
          .then(text => {
              try {
@@ -68,7 +70,7 @@ document.getElementById('product-form').addEventListener('submit', function(e) {
      
      console.log('About to POST to /api/products');
      
-     fetch('http://127.0.0.1:3000/api/products', {
+     fetch(API_URL + '/api/products', {
          method: 'POST',
          body: formData
      })
@@ -91,7 +93,7 @@ document.getElementById('product-form').addEventListener('submit', function(e) {
 
 function deleteProduct(id) {
      if (confirm('Delete?')) {
-         fetch('http://127.0.0.1:3000/api/products/' + id, { method: 'DELETE' })
+         fetch(API_URL + '/api/products/' + id, { method: 'DELETE' })
              .then(r => r.text())
              .then(text => {
                  if (text) {
