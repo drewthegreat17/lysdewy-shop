@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RandomStuff - Pre-Loved Items</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header class="top-header">
+        <div class="header-top">
+            <button class="logo-btn" onclick="openAboutModal()">
+                <img src="PICTURES/LOGO.jpg" alt="Lysdewy RandomStuff Logo" class="logo-img">
+            </button>
+            <nav class="top-nav">
+                <button class="nav-link active">Home</button>
+                <button class="nav-link">Featured</button>
+                <button class="nav-link" onclick="openAboutModal()">About</button>
+                <button class="nav-link">Contact</button>
+                <a href="admin.html" class="nav-link admin-link" title="Admin Panel">⚙️</a>
+            </nav>
+        </div>
+    </header>
+
+    <nav class="category-nav">
+        <ul>
+            <li><button class="category-btn active" data-category="all">All Items</button></li>
+            <li><button class="category-btn" data-category="books">📚 Books</button></li>
+            <li><button class="category-btn" data-category="clothing">👕 Clothing</button></li>
+            <li><button class="category-btn" data-category="electronics">💻 Electronics</button></li>
+        </ul>
+    </nav>
+
+    <div class="featured-sections">
+         <div class="container">
+             <div class="featured-grid">
+                 <div class="featured-category featured-btn" data-featured="New Arrival">
+                     <h3>✨ New Arrival</h3>
+                     <p>Fresh items just added</p>
+                 </div>
+                 <div class="featured-category featured-btn" data-featured="Good as New">
+                     <h3>💎 Good as New</h3>
+                     <p>Excellent condition items</p>
+                 </div>
+                 <div class="featured-category featured-btn" data-featured="Pre-loved">
+                     <h3>♻️ Pre-loved</h3>
+                     <p>Gently used treasures</p>
+                 </div>
+             </div>
+         </div>
+     </div>
+
+    <div class="container">
+        <div class="controls-section">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search items by name...">
+            </div>
+            <div class="sort-box">
+                <label for="sort-select" style="color: #333; font-weight: 500;">Sort by:</label>
+                <select id="sort-select">
+                    <option value="newest">Newest</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="name">Name (A-Z)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="filter-section">
+            <p id="filter-info"></p>
+        </div>
+
+        <div class="products-grid" id="products-grid"></div>
+    </div>
+
+    <div id="about-modal" class="modal">
+        <div class="modal-overlay" onclick="closeAboutModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeAboutModal()">×</button>
+            <h2>About Lysdewy RandomStuff</h2>
+            <p>Welcome to Lysdewy RandomStuff, where sustainable shopping meets endless possibilities. We believe in giving pre-loved items a second chance while helping our community reduce waste and discover unique treasures.</p>
+            
+            <div class="about-content">
+                <div class="about-item">
+                    <h3>Our Mission</h3>
+                    <p>To create a vibrant marketplace where customers can find quality pre-loved items across all categories—from books and clothing to home goods and electronics—while supporting a sustainable lifestyle.</p>
+                </div>
+                <div class="about-item">
+                    <h3>Why Choose Us</h3>
+                    <p>Every item in our collection is carefully curated to ensure quality. We offer competitive pricing, a diverse selection, and a seamless browsing experience that makes finding your next favorite item easy and enjoyable.</p>
+                </div>
+                <div class="about-item">
+                    <h3>Sustainability</h3>
+                    <p>By shopping with us, you're making a positive impact on the environment. Every purchase extends the lifecycle of products, reduces landfill waste, and promotes a circular economy for a better future.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 RandomStuff. Sustainable shopping, one item at a time.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+</body>
+</html>
